@@ -1,5 +1,3 @@
-# student-performance-analysis
-
 # Students-Performance-Analysis
 Dataset :
    synthetic dataset 
